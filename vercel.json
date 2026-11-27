@@ -3,5 +3,17 @@
   "installCommand": "",
   "buildCommand": "echo static site, nothing to build",
   "outputDirectory": "site",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/index.htm",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.htm",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }
